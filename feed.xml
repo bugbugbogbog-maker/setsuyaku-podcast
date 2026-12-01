@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+     xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd"
+     xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>節約実験室</title>
+    <link>https://www.youtube.com/@setsuyakulab</link>
+    <atom:link href="https://bugbugbogbog-maker.github.io/setsuyaku-podcast/feed.xml" rel="self" type="application/rss+xml"/>
+    <description>YouTubeチャンネル「節約実験室」の音声版です。電気代・食費・日用品など、毎日のお金に効く節約ワザを、公的データや目安価格で「実験」して確かめる番組。動画で公開した内容を、そのまま耳で聞ける音声でお届けします。金額は各回の出典条件での目安です。実際の金額は機種・環境・料金プランで変わります。</description>
+    <language>ja</language>
+    <copyright>AIGA</copyright>
+    <lastBuildDate>Wed, 02 Dec 2026 01:59:04 +0900</lastBuildDate>
+    <itunes:author>AIGA</itunes:author>
+    <itunes:subtitle>YouTubeチャンネル「節約実験室」の音声版ポッドキャスト</itunes:subtitle>
+    <itunes:summary>YouTubeチャンネル「節約実験室」の音声版です。電気代・食費・日用品など、毎日のお金に効く節約ワザを、公的データや目安価格で「実験」して確かめる番組。動画で公開した内容を、そのまま耳で聞ける音声でお届けします。金額は各回の出典条件での目安です。実際の金額は機種・環境・料金プランで変わります。</itunes:summary>
+    <itunes:owner>
+      <itunes:name>AIGA</itunes:name>
+      <itunes:email>kozinyou0618@gmail.com</itunes:email>
+    </itunes:owner>
+    <itunes:image href="https://bugbugbogbog-maker.github.io/setsuyaku-podcast/cover.jpg"/>
+    <itunes:category text="Education">
+      <itunes:category text="How To"/>
+    </itunes:category>
+    <itunes:explicit>no</itunes:explicit>
+    <itunes:type>episodic</itunes:type>
+    <image>
+      <url>https://bugbugbogbog-maker.github.io/setsuyaku-podcast/cover.jpg</url>
+      <title>節約実験室</title>
+      <link>https://www.youtube.com/@setsuyakulab</link>
+    </image>
+    <item>
+      <title>冷蔵庫の電気代を実験してみた｜設定「強→中」で年間1,910円浮いた理由</title>
+      <description>冷蔵庫の電気代を実験してみた｜設定「強→中」で年間1,910円浮いた理由
+
+YouTube「節約実験室」で公開した動画の音声版です。
+止められない家電、冷蔵庫。だからこそ使い方の小さな差が1年分積み重なります。資源エネルギー庁の試算を出発点に、設定温度・詰め方・置き方・ドアの開け方を実験室らしく検証しました。
+設定「強→中」で年間約1,910円、詰め込みを半分にで約1,360円、放熱スペースの見直しで約1,400円。ただし条件の違う試算同士なので、単純な足し算はしないのが実験室の流儀です。
+
+出典：資源エネルギー庁 省エネポータルサイト「無理のない省エネ節約 キッチン」（冷蔵庫400L程度・消費電力200kWh/年程度・周囲温度22℃等の条件での試算、1kWhあたり31円前提）
+※金額は公的試算の条件での目安です。実際の電気代は機種・設置環境・使い方・料金プランで変わります。
+動画版はこちら：https://youtu.be/p-LT6lQ9-58</description>
+      <link>https://youtu.be/p-LT6lQ9-58</link>
+      <guid isPermaLink="false">https://bugbugbogbog-maker.github.io/setsuyaku-podcast/episodes/ep001-fridge.mp3</guid>
+      <pubDate>Mon, 30 Nov 2026 18:54:00 +0900</pubDate>
+      <enclosure url="https://bugbugbogbog-maker.github.io/setsuyaku-podcast/episodes/ep001-fridge.mp3" length="10352996" type="audio/mpeg"/>
+      <itunes:duration>10:47</itunes:duration>
+      <itunes:explicit>no</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+  </channel>
+</rss>
